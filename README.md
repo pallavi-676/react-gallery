@@ -35,13 +35,13 @@ This app fetches images from an external API and displays them in a clean grid w
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/pallavi-676/react-gallery.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd YOUR_REPO_NAME
+cd react-gallery
 ```
 
 3. Install dependencies:
@@ -97,9 +97,5 @@ src/
 
 **Pallavi Sarovar**
 
----
 
-## ⭐ Show your support
-
-If you like this project, consider giving it a ⭐ on GitHub!
 
